@@ -15,3 +15,4 @@ Le formulaire prépare un e-mail via `mailto:`. Il ne stocke pas et n'envoie pas
 
 ## Publication GitHub Pages
 Conserver la structure des dossiers. Publier le contenu du dossier du projet dans le dépôt GitHub pages.
+
